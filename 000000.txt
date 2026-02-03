@@ -1,0 +1,30 @@
+d
+stealth777999@fedora:~/CONFIDENCIAL/LABORATORIO DE INTELLIGENCIA ASTRONOMICA/03 02 2026$ python3 desenvolvimentodeentropiaporfocoproposital.py --particles 1000 --size 300 --steps 50 --visualize
+============================================================
+SISTEMA C2 - CRIAÇÃO DE ENTROPIA POR FOCO PROPOSITAL
+============================================================
+1. Inicializando partículas quânticas...
+2. Inicializando objetos macroscópicos...
+3. Calculando campo unipotente inicial...
+4. Executando simulação (10 passos)...
+5. Aplicando influência matemática...
+6. Executando mais passos de simulação...
+7. Gerando visualização...
+8. Gerando relatório criptografado...
+Relatório criptografado salvo como: c2_report.enc
+Chave criptográfica: b2b9f36d073987df9c04085ad6bcc8dd
+
+============================================================
+RESUMO DO SISTEMA:
+Estado Unipotente: 0.002777
+Média do Campo de Entropia: 0.000279
+Comprimento da Esteira: 31
+Objetos no Sistema: 9
+============================================================
+
+Sistema C2 inicializado com sucesso!
+Arquivos gerados:
+  - c2_simulation.png (visualização)
+  - c2_report.enc (relatório criptografado)
+  - c2_report_decrypted.json (relatório em texto claro)
+stealth777999@fedora:~/CONFIDENCIAL/LABORATORIO DE INTELLIGENCIA ASTRONOMICA/03 02 2026$ 

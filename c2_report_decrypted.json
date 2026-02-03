@@ -1,0 +1,90 @@
+{
+  "system_name": "C2 Entropy Focus System",
+  "timestamp": "2026-02-03T19:01:51.644631",
+  "cube_size": 200.0,
+  "num_particles": 500,
+  "unipotent_state": 0.0027773728583197735,
+  "entropy_field_mean": 0.00027891471549080046,
+  "entropy_field_std": 0.029177930619021696,
+  "octagonal_estela_length": 31,
+  "octagonal_estela_mean": 0.2727118738281139,
+  "particle_distribution": {
+    "electron": 166,
+    "proton": 164,
+    "neutron": 170
+  },
+  "macro_objects_summary": [
+    {
+      "type": "skyscraper",
+      "purpose": "Comercial",
+      "fuel": "El\u00e9trico",
+      "entropy": 0.14246485647092857,
+      "pattern_mean": 0.02387287570313157
+    },
+    {
+      "type": "skyscraper",
+      "purpose": "Residencial",
+      "fuel": "Solar",
+      "entropy": 0.13843864762348815,
+      "pattern_mean": 0.02387287570313157
+    },
+    {
+      "type": "skyscraper",
+      "purpose": "Misto",
+      "fuel": "Geot\u00e9rmico",
+      "entropy": 0.15077726880644837,
+      "pattern_mean": 0.02387287570313157
+    },
+    {
+      "type": "car",
+      "purpose": "Transporte",
+      "fuel": "Gasolina",
+      "entropy": 0.15382583251451223,
+      "pattern_mean": 1.0622226206070398
+    },
+    {
+      "type": "car",
+      "purpose": "Lazer",
+      "fuel": "El\u00e9trico",
+      "entropy": 0.14150436990948995,
+      "pattern_mean": 1.0622226206070398
+    },
+    {
+      "type": "car",
+      "purpose": "Trabalho",
+      "fuel": "Hidrog\u00eanio",
+      "entropy": 0.17710880971610551,
+      "pattern_mean": 1.0622226206070398
+    },
+    {
+      "type": "person",
+      "purpose": "Trabalhar",
+      "fuel": "Alimentos",
+      "entropy": 0.2596255244585157,
+      "pattern_mean": 0.06052507380974015
+    },
+    {
+      "type": "person",
+      "purpose": "Estudar",
+      "fuel": "Oxig\u00eanio",
+      "entropy": 0.22603167588057915,
+      "pattern_mean": 0.06052507380974015
+    },
+    {
+      "type": "person",
+      "purpose": "Lazer",
+      "fuel": "\u00c1gua",
+      "entropy": 0.22989706504741503,
+      "pattern_mean": 0.06052507380974015
+    }
+  ],
+  "mathematical_constants": {
+    "phi": 1.618033988749895,
+    "oct_ratio": 1.4142135623730951,
+    "oct_powers": [
+      3,
+      6,
+      9
+    ]
+  }
+}
