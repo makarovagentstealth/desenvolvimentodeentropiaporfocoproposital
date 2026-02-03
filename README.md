@@ -535,3 +535,17 @@ Este é um projeto de código aberto para exploração científica. Contribuiç�
 **⚠️ AVISO LEGAL:** Este sistema é para fins de pesquisa e simulação. A manipulação temporal real é teoricamente complexa e deve ser abordada com extrema cautela e responsabilidade ética.
 
 *"O tempo não é uma linha, mas um tecido. E cada fio que puxamos altera o padrão inteiro."* - Princípio da Interconexão Temporal
+
+https://darkstrikaptevilcorpcounterintelligency.wordpress.com/2026/02/03/c2-densenvolvimento-de-entropia-por-foco-proposital/
+
+___________________________________________________________________###__________________________
+
+https://renan21002200.wixsite.com/renansantoscyberseo
+
+https://counterintelligencecoursescybernetics.wordpress.com/
+
+https://cyberwarfarecounterintelligence.wordpress.com/
+
+https://darkstrikaptevilcorpcounterintelligency.wordpress.com/
+
+https://darkstrikecosmicstation.wordpress.com/
